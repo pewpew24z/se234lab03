@@ -1,2 +1,127 @@
-Nina Burger
-<link href="index.html"> go to index </link>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, blue 0%, rgb(16, 94, 162) 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .profile-card {
+            background: white;
+            max-width: 500px;
+            width: 100%;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .profile-header {
+            background: linear-gradient(135deg, #edb305 0%, #f6a429 100%);
+            padding: 40px 20px;
+            text-align: center;
+            color: white;
+        }
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            background: white;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            color: #000000;
+            font-weight: bold;
+        }
+        .profile-header h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .profile-header p {
+            opacity: 0.9;
+            font-size: 16px;
+        }
+        .profile-body {
+            padding: 30px;
+        }
+        .info-item {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #eee;
+        }
+        .info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        .info-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+        .info-value {
+            font-size: 16px;
+            color: #333;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            color: #edb305;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .back-link:hover {
+            color: #764ba2;
+            transform: translateX(-5px);
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="profile-header">
+            <div class="profile-pic">N</div>
+            <h1>Nina Burger</h1>
+            <p>CAMT STUDENT</p>
+        </div>
+        
+        <div class="profile-body">
+            <div class="info-item">
+                <div class="info-label">Email</div>
+                <div class="info-value">nina_burg@.cmu.ac.th</div>
+            </div>
+            
+            <div class="info-item">
+                <div class="info-label">Age</div>
+                <div class="info-value">20 years old</div>
+            </div>
+            
+            <div class="info-item">
+                <div class="info-label">Location</div>
+                <div class="info-value">Chiang Mai, Thailand</div>
+            </div>
+            
+            <div class="info-item">
+                <div class="info-label">About Me</div>
+                <div class="info-value">I love cat</div>
+            </div>
+            
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
