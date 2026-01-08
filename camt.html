@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAMT - Chiang Mai University</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .header {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #667eea;
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #666;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        .university {
+            color: #764ba2;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        .info-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        .card-title {
+            font-size: 24px;
+            color: #667eea;
+            margin-bottom: 20px;
+            font-weight: bold;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+        }
+        .program-list {
+            list-style: none;
+        }
+        .program-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+            color: #555;
+            font-size: 16px;
+        }
+        .program-list li:last-child {
+            border-bottom: none;
+        }
+        .program-list li:before {
+            content: "📚 ";
+            margin-right: 10px;
+        }
+        .description {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.8;
+        }
+        .highlight {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            border-left: 4px solid #667eea;
+        }
+        .back-link {
+            display: inline-block;
+            background: white;
+            color: #667eea;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+        }
+        .back-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        .link-container {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>CAMT</h1>
+            <div class="subtitle">College of Arts, Media and Technology</div>
+            <div class="university">Chiang Mai University</div>
+        </div>
+        
+        <div class="content-grid">
+            <div class="info-card">
+                <div class="card-title">About CAMT</div>
+                <div class="description">
+                    The College of Arts, Media and Technology (CAMT) is a leading institution at Chiang Mai University, 
+                    dedicated to nurturing creativity and innovation in the digital age. We combine artistic expression 
+                    with cutting-edge technology to prepare students for the future.
+                    <div class="highlight">
+                        <strong>Vision:</strong> To be a leading college in arts, media, and technology education in Southeast Asia.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="info-card">
+                <div class="card-title">Programs Offered</div>
+                <ul class="program-list">
+                    <li>Digital Media</li>
+                    <li>Animation & Visual Effects</li>
+                    <li>Game Design & Development</li>
+                    <li>Interactive Media</li>
+                    <li>Digital Art & Design</li>
+                    <li>Film Production</li>
+                </ul>
+            </div>
+            
+            <div class="info-card">
+                <div class="card-title">Facilities</div>
+                <ul class="program-list">
+                    <li>Animation Studio</li>
+                    <li>Sound Recording Studio</li>
+                    <li>Film Production Studio</li>
+                    <li>Computer Labs</li>
+                    <li>Digital Library</li>
+                    <li>Exhibition Gallery</li>
+                </ul>
+            </div>
+            
+            <div class="info-card">
+                <div class="card-title">Contact Information</div>
+                <div class="description">
+                    <strong>Location:</strong> Chiang Mai University<br>
+                    239 Huay Kaew Road, Muang District<br>
+                    Chiang Mai 50200, Thailand<br><br>
+                    <strong>Email:</strong> info@camt.cmu.ac.th<br>
+                    <strong>Phone:</strong> +66 53 942 000
+                </div>
+            </div>
+        </div>
+        
+        <div class="link-container">
+            <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
